@@ -192,7 +192,11 @@ private extension VideoLibraryViewModel {
         
         Task {
             loadFavoritesFromDiskIfNeeded()
-            items = await loadVideoItems(at: folder, preserveFavoriteStateFrom: items)
+            
+            items = await loadVideoItems(at: folder, preserveFavoriteStateFrom: items).sorted {
+                $0.url.lastPathComponent.localizedStandardCompare($1.url.lastPathComponent) == .orderedAscending
+            }
+            
             syncFavoritesToItems()
         }
     }
