@@ -12,7 +12,7 @@ struct VideoPlayerUIApp: App {
     
     var body: some Scene {
         WindowGroup {
-            Content()
+            ContentView()
                 .preferredColorScheme(.light)
         }
     }

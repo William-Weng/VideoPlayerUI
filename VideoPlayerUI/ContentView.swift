@@ -1,14 +1,15 @@
 //
-//  Content.swift
+//  ContentView.swift
 //  VideoPlayerUI
 //
 //  Created by William.Weng on 2026/7/16.
 //
 
 import SwiftUI
+import AVFAudio
 
 // MARK: - Root TabView
-struct Content: View {
+struct ContentView: View {
 
     @State private var selectedTab: MainTab = .videos
     @State private var itemViewModel: VideoLibraryViewModel
@@ -43,10 +44,23 @@ struct Content: View {
         favoriteStore = FavoriteStoreService(baseUrl: Constant.rootFolder, filename: Constant.favoriteFileName)
         _itemViewModel = .init(initialValue: .init(favoriteStore: favoriteStore))
         _favoriteViewModel = .init(initialValue: .init(favoriteStore: favoriteStore))
+        setupAudioSession()
+    }
+}
+
+private extension ContentView {
+    
+    func setupAudioSession() {
+        do {
+            try AVAudioSession.sharedInstance().setCategory(.playback, mode: .default, options: [])
+            try AVAudioSession.sharedInstance().setActive(true)
+        } catch {
+            print("音訊會話設定失敗: \(error.localizedDescription)")
+        }
     }
 }
 
 #Preview {
-    Content()
+    ContentView()
 }
 
