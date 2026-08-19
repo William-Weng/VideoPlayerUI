@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/William-Weng/WWFileService",
       "state" : {
-        "revision" : "8bde27fb0696968b9220737ec9edd36a151e7812",
-        "version" : "1.2.3"
+        "revision" : "e054b2732f4f2b2cb25fff77ef7521aad0514f14",
+        "version" : "1.3.0"
       }
     },
     {
