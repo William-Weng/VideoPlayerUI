@@ -31,6 +31,6 @@ https://github.com/user-attachments/assets/3c3da5e6-64f8-4b2f-8b34-ac9be00b6490
 
 | 名稱 | 功能 |
 | --- | --- |
-| [WWFileService](https://swiftpackageindex.com/William-Weng) | 輕量、純 `Foundation` 的檔案工具集合，專門整理「資料夾、檔案、遞迴掃描、檔案資訊」這幾種常見需求 |
-| [WWSimpleVideoPlayerViewUI](https://swiftpackageindex.com/William-Weng) | 根據 Apple 的 `AVPlayerViewController` 與 `AVPlayer` 所開發的輕量影片播放器 |
+| [WWFileService](https://github.com/William-Weng/WWFileService) | 輕量、純 `Foundation` 的檔案工具集合，專門整理「資料夾、檔案、遞迴掃描、檔案資訊」這幾種常見需求 |
+| [WWSimpleVideoPlayerViewUI](https://github.com/William-Weng/WWSimpleVideoPlayerViewUI) | 根據 Apple 的 `AVPlayerViewController` 與 `AVPlayer` 所開發的輕量影片播放器 |
 

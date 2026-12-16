@@ -26,7 +26,6 @@ struct VideoPlayerPage: View {
     var body: some View {
         
         WWSimpleVideoPlayerViewUI<VideoItem>(source: $item, isAutoplay: $isAutoplay, configure: configure)
-            .frame(maxWidth: .infinity)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .ignoresSafeArea(.container, edges: .top)
             .toolbar(showsChrome ? .visible : .hidden, for: .navigationBar)
