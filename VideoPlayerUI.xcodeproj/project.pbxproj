@@ -10,8 +10,9 @@
 		8104545D300DBFAB00A561BF /* WWSimpleVideoPlayerViewUI in Frameworks */ = {isa = PBXBuildFile; productRef = 8104545C300DBFAB00A561BF /* WWSimpleVideoPlayerViewUI */; };
 		810454DF300E22D200A561BF /* WWFileService in Frameworks */ = {isa = PBXBuildFile; productRef = 810454DE300E22D200A561BF /* WWFileService */; };
 		811DC356300F01A900DFDD69 /* WWSimpleVideoPlayerViewUI in Frameworks */ = {isa = PBXBuildFile; productRef = 811DC355300F01A900DFDD69 /* WWSimpleVideoPlayerViewUI */; };
-		811DC359300F06CE00DFDD69 /* WWSimpleVideoPlayerViewUI in Frameworks */ = {isa = PBXBuildFile; productRef = 811DC358300F06CE00DFDD69 /* WWSimpleVideoPlayerViewUI */; };
 		81406A123008DFF400BD511B /* WWFileService in Frameworks */ = {isa = PBXBuildFile; productRef = 81406A113008DFF400BD511B /* WWFileService */; };
+		8193A5B130D269C30072D693 /* WWSimpleVideoPlayerViewUI in Frameworks */ = {isa = PBXBuildFile; productRef = 8193A5B030D269C30072D693 /* WWSimpleVideoPlayerViewUI */; };
+		8193A5E630D26B220072D693 /* WWSimpleVideoPlayerViewUI in Frameworks */ = {isa = PBXBuildFile; productRef = 8193A5E530D26B220072D693 /* WWSimpleVideoPlayerViewUI */; };
 		81F50FD3300E2B27008AFDA8 /* WWFileService in Frameworks */ = {isa = PBXBuildFile; productRef = 81F50FD2300E2B27008AFDA8 /* WWFileService */; };
 /* End PBXBuildFile section */
 
@@ -45,12 +46,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				811DC359300F06CE00DFDD69 /* WWSimpleVideoPlayerViewUI in Frameworks */,
+				8193A5B130D269C30072D693 /* WWSimpleVideoPlayerViewUI in Frameworks */,
 				810454DF300E22D200A561BF /* WWFileService in Frameworks */,
 				8104545D300DBFAB00A561BF /* WWSimpleVideoPlayerViewUI in Frameworks */,
 				81406A123008DFF400BD511B /* WWFileService in Frameworks */,
 				811DC356300F01A900DFDD69 /* WWSimpleVideoPlayerViewUI in Frameworks */,
 				81F50FD3300E2B27008AFDA8 /* WWFileService in Frameworks */,
+				8193A5E630D26B220072D693 /* WWSimpleVideoPlayerViewUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,7 +100,8 @@
 				810454DE300E22D200A561BF /* WWFileService */,
 				81F50FD2300E2B27008AFDA8 /* WWFileService */,
 				811DC355300F01A900DFDD69 /* WWSimpleVideoPlayerViewUI */,
-				811DC358300F06CE00DFDD69 /* WWSimpleVideoPlayerViewUI */,
+				8193A5B030D269C30072D693 /* WWSimpleVideoPlayerViewUI */,
+				8193A5E530D26B220072D693 /* WWSimpleVideoPlayerViewUI */,
 			);
 			productName = VideoPlayerUI;
 			productReference = 8140699D3008868E00BD511B /* VideoPlayerUI.app */;
@@ -112,7 +115,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2630;
-				LastUpgradeCheck = 2630;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					8140699C3008868E00BD511B = {
 						CreatedOnToolsVersion = 26.3;
@@ -130,7 +133,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				81F50FD1300E2B27008AFDA8 /* XCRemoteSwiftPackageReference "WWFileService" */,
-				811DC357300F06CE00DFDD69 /* XCRemoteSwiftPackageReference "WWSimpleVideoPlayerViewUI" */,
+				8193A5E430D26B220072D693 /* XCRemoteSwiftPackageReference "WWSimpleVideoPlayerViewUI" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8140699E3008868E00BD511B /* Products */;
@@ -222,6 +225,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -279,6 +283,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -290,7 +295,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 20260810;
+				CURRENT_PROJECT_VERSION = 20261216;
 				DEVELOPMENT_TEAM = 4Q5CYDAG3B;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -302,12 +307,12 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8.1;
+				MARKETING_VERSION = 0.8.2;
 				PRODUCT_BUNDLE_IDENTIFIER = idv.william.VideoPlayerUI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -330,7 +335,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 20260810;
+				CURRENT_PROJECT_VERSION = 20261216;
 				DEVELOPMENT_TEAM = 4Q5CYDAG3B;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -342,12 +347,12 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.8.1;
+				MARKETING_VERSION = 0.8.2;
 				PRODUCT_BUNDLE_IDENTIFIER = idv.william.VideoPlayerUI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -388,12 +393,12 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		811DC357300F06CE00DFDD69 /* XCRemoteSwiftPackageReference "WWSimpleVideoPlayerViewUI" */ = {
+		8193A5E430D26B220072D693 /* XCRemoteSwiftPackageReference "WWSimpleVideoPlayerViewUI" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/William-Weng/WWSimpleVideoPlayerViewUI";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 1.3.4;
+				minimumVersion = 1.4.0;
 			};
 		};
 		81F50FD1300E2B27008AFDA8 /* XCRemoteSwiftPackageReference "WWFileService" */ = {
@@ -419,14 +424,18 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = WWSimpleVideoPlayerViewUI;
 		};
-		811DC358300F06CE00DFDD69 /* WWSimpleVideoPlayerViewUI */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 811DC357300F06CE00DFDD69 /* XCRemoteSwiftPackageReference "WWSimpleVideoPlayerViewUI" */;
-			productName = WWSimpleVideoPlayerViewUI;
-		};
 		81406A113008DFF400BD511B /* WWFileService */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = WWFileService;
+		};
+		8193A5B030D269C30072D693 /* WWSimpleVideoPlayerViewUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WWSimpleVideoPlayerViewUI;
+		};
+		8193A5E530D26B220072D693 /* WWSimpleVideoPlayerViewUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8193A5E430D26B220072D693 /* XCRemoteSwiftPackageReference "WWSimpleVideoPlayerViewUI" */;
+			productName = WWSimpleVideoPlayerViewUI;
 		};
 		81F50FD2300E2B27008AFDA8 /* WWFileService */ = {
 			isa = XCSwiftPackageProductDependency;

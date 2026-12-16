@@ -21,13 +21,14 @@ struct VideoPlayerPage: View {
     @State private var showsChrome = true
     
     // 播放器外觀設定
-    private let configure: WWSimpleVideoPlayerConfigure = .init(thumb: Image("bilibili"), mainColor: .mint, thumbnailStep: 5.0, thumbnailSize: .init(width: 240, height: 136))
+    private let configure: WWSimpleVideoPlayerConfigure = .init(thumb: Image("bilibili"), mainColor: .mint, thumbnailStep: 5.0, thumbnailSize: .init(width: 240, height: 136), textColor: .white, progressBarColor: .black.opacity(0.5))
     
     var body: some View {
         
         WWSimpleVideoPlayerViewUI<VideoItem>(source: $item, isAutoplay: $isAutoplay, configure: configure)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .ignoresSafeArea(.container, edges: .top)
+            .background(Color.black)
             .toolbar(showsChrome ? .visible : .hidden, for: .navigationBar)
             .toolbar {
                 toolBarTitleView
