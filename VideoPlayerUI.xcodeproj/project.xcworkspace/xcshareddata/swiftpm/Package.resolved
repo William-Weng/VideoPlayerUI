@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/William-Weng/WWSimpleVideoPlayerViewUI",
       "state" : {
-        "revision" : "cb8a1502758e490745419fbca64fd778fb074688",
-        "version" : "1.4.0"
+        "revision" : "c2e8a0c93792f78aa30fdc735e9cc44f8ca2c5dd",
+        "version" : "1.4.1"
       }
     }
   ],

@@ -40,15 +40,9 @@ final class FavoriteStoreService {
 
 extension FavoriteStoreService {
     
-    /// 對外暴露唯讀的收藏清單（影片 URL -> Date）
-    /// 內部雖然以相對路徑儲存，但這裡會轉回完整 URL，方便外部使用。
+    /// 對外暴露唯讀的收藏清單（影片 URL -> Date）；內部雖然以相對路徑儲存，但這裡會轉回完整 URL，方便外部使用
     var favorite: [URL: Date] {
-        
-        Dictionary(
-            uniqueKeysWithValues: state.favorite.map { relativePath, date in
-                (baseUrl.appending(path: relativePath), date)
-            }
-        )
+        Dictionary(uniqueKeysWithValues: state.favorite.map { relativePath, date in (baseUrl.appending(path: relativePath), date) })
     }
 }
 
@@ -83,8 +77,7 @@ extension FavoriteStoreService {
     
     /// 從指定檔案載入收藏狀態
     ///
-    /// 會把 `fileUrl` 所指向的 JSON 檔讀入並 decode 成 `FavoriteStoreState`，
-    /// 取代目前記憶體中的 `state`
+    /// 會把 `fileUrl` 所指向的 JSON 檔讀入並 decode 成 `FavoriteStoreState`，取代目前記憶體中的 `state`
     /// - Throws: 若檔案不存在、內容格式錯誤或讀取失敗，則拋出對應錯誤
     func load() throws {
         
@@ -96,7 +89,7 @@ extension FavoriteStoreService {
     
     /// 將目前收藏狀態儲存到指定檔案
     ///
-    /// 會把 `state` 編碼成 JSON 資料，並寫入 `fileUrl` 指定的位置，JSON 內只會保存相對路徑，不會存完整絕對路徑；一般在使用者切換收藏（add/remove）後呼叫，以確保重啟 app 時收藏仍然存在。
+    /// 會把 `state` 編碼成 JSON 資料，並寫入 `fileUrl` 指定的位置，JSON 內只會保存相對路徑，不會存完整絕對路徑；一般在使用者切換收藏（add/remove）後呼叫，以確保重啟 app 時收藏仍然存在
     /// - Throws: 若編碼或寫入檔案失敗，則拋出對應錯誤
     func save() throws {
         
@@ -107,26 +100,14 @@ extension FavoriteStoreService {
     }
 }
 
-extension JSONDecoder {
-    
-    static func iso8601(outputFormatting: JSONEncoder.OutputFormatting = [.prettyPrinted, .sortedKeys]) {
-        
-        let encoder = JSONEncoder()
-        
-        encoder.outputFormatting = outputFormatting
-        encoder.dateEncodingStrategy = .iso8601
-    }
-}
-
 //// MARK: - 私有API
 private extension FavoriteStoreService {
     
-    /// 將完整影片 URL 轉成相對於 `baseUrl` 的路徑字串。
+    /// 將完整影片 URL 轉成相對於 `baseUrl` 的路徑字串
     ///
-    /// 例如：
-    /// `/Documents/Anime/Demo.mp4` -> `Anime/Demo.mp4`
+    /// 例如： `/Documents/Anime/Demo.mp4` -> `Anime/Demo.mp4`
     ///
-    /// 若 URL 不在 `baseUrl` 底下，回傳 `nil`。
+    /// 若 URL 不在 `baseUrl` 底下，回傳 `nil`
     func relativePath(from url: URL) -> String? {
         
         let basePath = baseUrl.standardizedFileURL.path
